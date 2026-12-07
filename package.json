@@ -1,6 +1,6 @@
 {
   "name": "sg208-button",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "description": "Two accessible Vue 3 buttons themed with CSS custom properties",
   "author": "Syailendra Ginting (https://github.com/sg208)",
   "license": "MIT",
@@ -47,8 +47,8 @@
     "typecheck": "vue-tsc --noEmit -p tsconfig.json",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "format": "prettier . --write",
-    "format:check": "prettier . --check",
+    "format": "prettier . --write --ignore-path .gitignore --ignore-path .prettierignore --ignore-path .git/info/exclude",
+    "format:check": "prettier . --check --ignore-path .gitignore --ignore-path .prettierignore --ignore-path .git/info/exclude",
     "test": "vitest run",
     "verify": "pnpm run format:check && pnpm run lint && pnpm run typecheck && pnpm run test && pnpm run build && pnpm run build:demo",
     "deploy": "pnpm build:demo && wrangler deploy"
